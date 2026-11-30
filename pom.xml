@@ -35,7 +35,7 @@
         <typesafe.config.version>1.4.10</typesafe.config.version>
         <rocksdbjni.version>11.8.1</rocksdbjni.version>
         <netty.version>4.2.21.Final</netty.version>
-        <agrona.version>2.7.1</agrona.version>
+        <agrona.version>2.7.2</agrona.version>
         <streamex.version>0.9.0</streamex.version>
         <fastjson2.version>2.0.60</fastjson2.version>
         <disruptor.version>4.0.0</disruptor.version>
